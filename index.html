@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vishvitha K. – Aspiring Data Analyst | Power BI Developer</title>
+<meta name="claude:search" content="Personal portfolio website of Vishvitha K., an aspiring data analyst and Power BI developer from Chennai. Shows skills in Excel, Power BI, Tableau and Python, two internships, four projects, certifications and contact links. Styled like a clean analytics dashboard. Similar to a fresher resume or CV site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#F2F5F8; --surface:#FFFFFF; --ink:#13263B; --muted:#52637A; --line:#D5DDE6;
+  --teal:#0E7C86; --teal-soft:#DCF0F1; --gold:#F2B705; --gold-ink:#5C4400;
+  --head:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;
+  --body:'IBM Plex Sans','Segoe UI',system-ui,sans-serif;
+}
+:root:not([data-theme="light"]){color-scheme:light dark}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0E1A27; --surface:#152638; --ink:#E8EEF5; --muted:#9FB0C3; --line:#26394E;
+    --teal:#4CC2CB; --teal-soft:#12373F; --gold:#F5C842; --gold-ink:#F5C842;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#0E1A27; --surface:#152638; --ink:#E8EEF5; --muted:#9FB0C3; --line:#26394E;
+  --teal:#4CC2CB; --teal-soft:#12373F; --gold:#F5C842; --gold-ink:#F5C842;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--body)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--surface);z-index:10}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--surface);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;height:56px;overflow-x:auto;white-space:nowrap}
+nav b{font:800 18px var(--head);margin-right:auto}
+nav a{text-decoration:none;font-size:14px;font-weight:500;color:var(--muted)}
+nav a:hover{color:var(--teal)}
+section{padding:56px 0 8px}
+h1,h2,h3{font-family:var(--head);margin:0;line-height:1.1}
+h2{font-size:28px;font-weight:800;margin-bottom:24px;display:flex;align-items:center;gap:12px}
+h2::before{content:"";width:6px;height:26px;background:var(--gold);border-radius:3px}
+h3{font-size:19px;font-weight:700}
+p{margin:0 0 12px}
+.muted{color:var(--muted)}
+.hero{padding-top:48px}
+.hero h1{font-size:clamp(40px,8vw,72px);font-weight:800;letter-spacing:-.02em}
+.hero .title{font:600 clamp(17px,2.6vw,22px) var(--head);color:var(--teal);margin:12px 0 18px}
+.hero p.lead{max-width:62ch;font-size:17px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-block;padding:11px 20px;border-radius:8px;font-weight:600;text-decoration:none;border:2px solid var(--ink)}
+.btn.main{background:var(--gold);color:#13263B;border-color:var(--gold)}
+.btn:hover{transform:translateY(-1px)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:36px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:10px;padding:16px}
+.kpi:nth-child(even){border-top-color:var(--gold)}
+.kpi strong{display:block;font:800 40px/1 var(--head)}
+.kpi span{font-size:14px;color:var(--muted)}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px}
+.skills{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0;list-style:none}
+.skills li{background:var(--teal-soft);color:var(--ink);padding:8px 14px;border-radius:999px;font-weight:500;font-size:15px}
+.skills li.hl{background:var(--gold);color:#13263B;font-weight:600}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--teal);background:var(--teal-soft);padding:2px 10px;border-radius:6px;margin:0 6px 6px 0}
+ul.plain{margin:10px 0 0;padding-left:20px}
+ul.plain li{margin-bottom:4px}
+.row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
+.score{font:800 26px var(--head);color:var(--teal)}
+.timeline{display:grid;gap:16px}
+.award{display:flex;gap:16px;align-items:center;background:var(--gold);color:#13263B;border-radius:12px;padding:20px}
+.award svg{flex:none}
+.award strong{font:800 20px var(--head);display:block}
+footer{padding:48px 0 40px;margin-top:48px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.contact a{color:var(--teal);font-weight:600;word-break:break-all}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<nav aria-label="Main">
+  <div class="wrap">
+    <b>Vishvitha K.</b>
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a>
+    <a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main class="wrap">
+  <header class="hero">
+    <h1>Vishvitha K.</h1>
+    <div class="title">Aspiring Data Analyst | Power BI Developer</div>
+    <p class="lead">I turn raw data into dashboards and insights people can act on. Based in Chennai, Tamil Nadu, and looking for an entry-level Data Analyst, MIS or Power BI role.</p>
+    <div class="btns">
+      <a class="btn main" href="#projects">See my projects</a>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+    <div class="kpis" aria-label="Portfolio at a glance">
+      <div class="kpi"><strong>2</strong><span>Internships</span></div>
+      <div class="kpi"><strong>4</strong><span>Projects built</span></div>
+      <div class="kpi"><strong>3</strong><span>Certifications</span></div>
+      <div class="kpi"><strong>1st</strong><span>Prize, BI competition</span></div>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>About me</h2>
+    <div class="panel">
+      <p>I'm a B.Sc. Computer Science with Data Science student at DRBCCC Hindu College, with 76% in my degree so far. I work with Excel, Power BI, Tableau, Python and Java, and I enjoy building dashboards that make data easy to read.</p>
+      <p class="muted" style="margin:0"><b>Career objective:</b> To build a career in data analytics by applying my technical knowledge, sharpening my analytical skills and contributing to organizational growth through data-driven insights.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Technical skills</h2>
+    <ul class="skills">
+      <li class="hl">Power BI</li><li class="hl">Microsoft Excel</li><li class="hl">Tableau</li>
+      <li>Python</li><li>Java</li><li>HTML</li><li>Microsoft Word</li><li>Microsoft PowerPoint</li>
+    </ul>
+  </section>
+
+  <section id="experience">
+    <h2>Internships</h2>
+    <div class="grid">
+      <article class="panel">
+        <div class="row"><h3>Data Analytics Intern</h3><span class="muted">1 month</span></div>
+        <p class="muted">VIP Academy</p>
+        <ul class="plain">
+          <li>Learned Excel and Power BI.</li>
+          <li>Practiced dashboard creation and data visualization.</li>
+        </ul>
+      </article>
+      <article class="panel">
+        <div class="row"><h3>Excel Intern</h3><span class="muted">1 month</span></div>
+        <p class="muted">TechnoHacks</p>
+        <ul class="plain">
+          <li>Practiced data cleaning and Excel reporting.</li>
+          <li>Worked with Pivot Tables and spreadsheet functions.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+      <article class="panel">
+        <h3>Student Analysis Dashboard</h3>
+        <p class="muted">A department-wise view of student data using KPIs, charts and visual reports.</p>
+        <span class="tag">Excel</span><span class="tag">Power BI</span>
+      </article>
+      <article class="panel">
+        <h3>SmartSpend – Expense Tracker</h3>
+        <p class="muted">An expense tracking website with income and expense management.</p>
+        <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+      </article>
+      <article class="panel">
+        <h3>Task Management System</h3>
+        <p class="muted">A REST API to create, view, update, delete, search and filter tasks.</p>
+        <span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">MongoDB</span>
+      </article>
+      <article class="panel">
+        <h3>AI FAQ Interface</h3>
+        <p class="muted">The frontend interface I designed for an AI-based FAQ project.</p>
+        <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+      </article>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="timeline">
+      <article class="panel row">
+        <div><h3>B.Sc. Computer Science with Data Science</h3><p class="muted" style="margin:4px 0 0">DRBCCC Hindu College · Currently pursuing</p></div>
+        <div class="score">76%</div>
+      </article>
+      <article class="panel row">
+        <div><h3>Higher Secondary Certificate (HSC)</h3><p class="muted" style="margin:4px 0 0">Government Girls Model Higher Secondary School · 2024</p></div>
+        <div class="score">56%</div>
+      </article>
+      <article class="panel row">
+        <div><h3>Secondary School Leaving Certificate (SSLC)</h3><p class="muted" style="margin:4px 0 0">Government Girls Model Higher Secondary School · 2021</p></div>
+        <div class="score">64.2%</div>
+      </article>
+    </div>
+  </section>
+
+  <section id="achievements">
+    <h2>Achievements and certifications</h2>
+    <div class="award">
+      <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg>
+      <div><strong>First Prize</strong>Business Intelligence Competition</div>
+    </div>
+    <ul class="skills" style="margin-top:16px">
+      <li>Green Technology</li><li>Photoshop</li><li>GUVI AI</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="panel contact">
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/vishvitha-kumaraguru-457861315/" target="_blank" rel="noopener">linkedin.com/in/vishvitha-kumaraguru-457861315</a></p>
+      <p>Location: Chennai, Tamil Nadu</p>
+      <p style="margin:0">Languages: Tamil, English</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© Vishvitha K. · Chennai, Tamil Nadu</div>
+</footer>
+</body>
+</html>
